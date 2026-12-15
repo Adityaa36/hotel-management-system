@@ -1,0 +1,11 @@
+# Compiled output
+bin/
+*.class
+
+# Local credentials (copy db.properties.example to db.properties)
+db.properties
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
